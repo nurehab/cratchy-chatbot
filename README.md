@@ -4,7 +4,7 @@
 
 ---
 
-## ✨ Features
+## Features
 
 - **Real-time AI Conversational Context:** Seamlessly holds context using active chat history arrays.
 - **Multimodal Support:** Allows users to upload images and text files, analyzing them using Gemini's visual models.
@@ -51,11 +51,11 @@
 
 #### Dark Theme Grid & Chat Flow
 
-![Dark Mode Chat](https://raw.githubusercontent.com/YourUsername/repositoryName/main/screenshots/dark-mode.png)
+<img width="1556" height="795" alt="Screenshot from 2026-03-27 13-11-43" src="https://github.com/user-attachments/assets/639c4dc7-3a0d-4d25-8680-42a7afa54091" />
 
 #### Responsive Lightweight Previews
 
-![Mobile Responsive Previews](https://raw.githubusercontent.com/YourUsername/repositoryName/main/screenshots/responsive.png)
+<img width="517" height="774" alt="Screenshot from 2026-03-27 13-13-49" src="https://github.com/user-attachments/assets/80acee61-1ded-4c95-a40f-471934c5cb22" />
 
 ---
 
